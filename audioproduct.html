@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لیست محصولات - صوتی</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="font3/css/all.css">
+</head>
+<body>
+<header class="site-navigation">
+    <div class="nav-wrapper">
+
+        
+       
+       <div class="co-shop-logo"> <div class="shop-logo">Audio<span class="red-text">Visual</span>Shop</div> </div>
+        
+       <div class="makes-header-row">
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+            <label for="menu-toggle" class="hamburger-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="main-nav-links">
+                <ul>
+                    <li><a href="home.html">صفحه اصلی</a></li>
+                    <li><a href="tvproduct.html">تلویزیون</a></li>
+                    <li><a href="audioproduct.html">سیستم صوتی</a></li>
+                    <li><a href="gajetproduct.html"> کالای دیجیتال</a></li>
+                    <li><a href="article.html">آخرین مقالات</a></li>
+                </ul>
+            </nav>
+        
+            <div class="respensive-header">
+                <div class="search-container">
+                    <form action="" class="search-btn" >
+                        <button type="submit"><i class="fa fa-search"></i></button>
+                        <input type="text" placeholder="جستجوی محصول...">
+                    
+                    </form>
+                </div>
+                <div class="log-item">
+                    <button class="butt" onclick="location.href='info.html'"><i class="fas fa-user" style="color: white;"></i></button>
+                    <button class="butt" onclick="location.href='cartreport.html'"><img src="icon/icons8_shopping_cart_480px.png" alt="" class="shopping-basket"></button>
+                    
+                </div>
+            </div>
+       </div>
+        
+           
+    </div>
+</header>
+    <div style="height: 10px;"></div>
+
+<div class="archive-wrapper">
+    <!-- هدر صفحه و بخش مرتب‌سازی -->
+    <header class="archive-header">
+        <h1>تلویزیون‌های هوشمند</h1>
+        <div class="sorting-options">
+            <label>مرتب‌سازی:</label>
+            <select>
+                <option>جدیدترین</option>
+                <option>ارزان‌ترین</option>
+                <option>گران‌ترین</option>
+                <option>پرفروش‌ترین</option>
+            </select>
+        </div>
+    </header>
+
+    <div class="archive-content">
+        <!-- بخش فیلترها (سمت راست) -->
+        <aside class="filter-sidebar">
+            <form action="">
+            <div class="filter-box">
+                <h3>درگاه شارژ</h3>
+                <label><input type="checkbox"> type-c</label>
+                <label><input type="checkbox"> jak 3.5</label>
+                <label><input type="checkbox"> wireless</label>
+                <label><input type="checkbox"> battery</label>
+            </div>
+
+            <div class="filter-box">
+                <h3> نوع اتصال</h3>
+                <label><input type="checkbox">&nbsp;سیمی </label>
+                <label><input type="checkbox">&nbsp;بی سیم  </label>
+            </div>
+
+            <div class="filter-box">
+                <h3>محدوده قیمت (تومان)</h3>
+                <input type="range" min="0" max="100" class="price-slider">
+                <div class="price-labels">
+                    <span>از ۱ میلیون</span>
+                    <span>تا ۱۰ میلیون</span>
+                </div>
+            </div>
+            
+            <button type="submit" class="apply-filter-btn">اعمال فیلتر</button>
+        </form>
+        </aside>
+
+        <!-- بخش نمایش محصولات (سمت چپ) -->
+        
+        <main class="body-card" style="display: flex; flex-direction: column; gap: 15px;">
+            <div class="products-grid">
+            <!-- کارت محصول ۱ -->
+            <div class="product-card">
+                <div class="product-badge">فروش ویژه</div>
+                <img src="./src/images/audio/quality,q_90.jpg" alt="تلویزیون" class="product-img" style="height: 60%;">
+                <div class="product-info">
+                    <h2 class="product-name">اسپیکر بلوتوثی قابل حمل مدل GD-125</h2>
+                    <div class="product-price-row">
+                        <span class="old-price">۳,۰۰۰,۰۰۰</span>
+                        <span class="main-price">۲,۵۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+
+            <!-- کارت محصول ۲ -->
+            <div class="product-card">
+                <img src="./src/images/audio/headphone.jpg" alt="تلویزیون" class="product-img" style="height: 50%;">
+                <div class="product-info">
+                    <h2 class="product-name">هدفون مخصوص بازی اونیکوما مدل k10 Pro</h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۵,۰۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+
+            <!-- کارت محصول ۳ -->
+            <div class="product-card">
+                <img src="./src/images/audio/speaker.jpg" alt="تلویزیون" class="product-img" style="height: 50%;">
+                <div class="product-info">
+                    <h2 class="product-name">اسپیکر بلوتوثی قابل حمل انکر مدل Soundcore Rave Party 2</h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۴,۰۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+            </div>
+
+
+        <!-- line two -->
+
+            <div class="products-grid">
+                <!-- کارت محصول ۱ -->
+                <div class="product-card">
+                    <div class="product-badge">1 عدد باقی مانده</div>
+                    <img src="./src/images/audio/bund.jpg" alt="تلویزیون" class="product-img">
+                    <div class="product-info">
+                        <h2 class="product-name"> سپیکر گیمینگ دسکتاپ تسکو </h2>
+                        <div class="product-price-row">
+                            <span class="old-price">۸,۱۴۴,۸۰۰</span>
+                            <span class="main-price">۲,۳۶۱,۷۰۰ تومان</span>
+                        </div>
+                        <button class="add-to-cart">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                <!-- کارت محصول ۲ -->
+                <div class="product-card">
+                    <img src="./src/images/audio/kareoky.jpg" alt="تلویزیون" class="product-img">
+                    <div class="product-info">
+                        <h2 class="product-name">سپیکر بلوتوثی قابل حمل مدل KARAOKE</h2>
+                        <div class="product-price-row">
+                            <span class="main-price">۸۳۰,۰۰۰  تومان</span>
+                        </div>
+                        <button class="add-to-cart">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                <!-- کارت محصول ۳ -->
+                <div class="product-card">
+                    <img src="./src/images/audio/speaker2.jpg" alt="تلویزیون" class="product-img">
+                    <div class="product-info">
+                        <h2 class="product-name"> اسپیکر بلوتوثی هارمن کاردن مدل SoundSticks 5</h2>
+                        <div class="product-price-row">
+                            <span class="main-price">۷۵,۴۰۰,۰۰۰ تومان</span>
+                        </div>
+                        <button class="add-to-cart">افزودن به سبد</button>
+                    </div>
+                </div>
+            </div>
+
+                <!-- line tree -->
+
+            <div class="products-grid">
+                <!-- کارت محصول ۱ -->
+                <div class="product-card">
+                    <div class="product-badge">ارسال رایگان</div>
+                    <img src="./src/images/audio/buds3.jpg" alt="تلویزیون" class="product-img">
+                    <div class="product-info">
+                        <h2 class="product-name">هدفون بلوتوثی اچ تی سی</h2>
+                        <div class="product-price-row">
+                            <span class="main-price">۴,۰۵۰,۰۰۰ تومان</span>
+                        </div>
+                        <button class="add-to-cart">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                <!-- کارت محصول ۲ -->
+                <div class="product-card">
+                    <img src="./src/images/audio/buds.jpg" alt="تلویزیون" class="product-img">
+                    <div class="product-info">
+                        <h2 class="product-name">هدفون بلوتوثی ریولینک</h2>
+                        <div class="product-price-row">
+                            <span class="main-price">۳,۱۸۹,۹۹۰ تومان</span>
+                        </div>
+                        <button class="add-to-cart">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                <!-- کارت محصول ۳ -->
+                <div class="product-card">
+                    <img src="./src/images/audio/buds2.jpg" alt="تلویزیون" class="product-img">
+                    <div class="product-info">
+                        <h2 class="product-name">هدفون بلوتوثی مخصوص بازی</h2>
+                        <div class="product-price-row">
+                            <span class="main-price">۱,۵۹۰,۰۰۰ تومان</span>
+                        </div>
+                        <button class="add-to-cart">افزودن به سبد</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer id="footer">
+        <div class="page-number">
+            <button class="footer-btn">1</button>
+            <button class="footer-btn">2</button>
+            <button class="footer-btn">...</button>
+            <button class="footer-btn">99</button>
+        </div>
+        
+    </footer>
+</div>
+
+</body>
+</html>

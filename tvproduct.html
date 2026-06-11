@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لیست محصولات - تلویزیون</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="font3/css/all.css">
+</head>
+<body>
+<header class="site-navigation">
+    <div class="nav-wrapper">
+
+        
+       
+       <div class="co-shop-logo"> <div class="shop-logo">Audio<span class="red-text">Visual</span>Shop</div> </div>
+        
+       <div class="makes-header-row">
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+            <label for="menu-toggle" class="hamburger-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="main-nav-links">
+                <ul>
+                    <li><a href="home.html">صفحه اصلی</a></li>
+                    <li><a href="tvproduct.html">تلویزیون</a></li>
+                    <li><a href="audioproduct.html">سیستم صوتی</a></li>
+                    <li><a href="gajetproduct.html"> کالای دیجیتال</a></li>
+                    <li><a href="article.html">آخرین مقالات</a></li>
+                </ul>
+            </nav>
+        
+            <div class="respensive-header">
+                <div class="search-container">
+                    <form action="" class="search-btn" >
+                        <button type="submit"><i class="fa fa-search"></i></button>
+                        <input type="text" placeholder="جستجوی محصول...">
+                    
+                    </form>
+                </div>
+                <div class="log-item">
+                    <button class="butt" onclick="location.href='info.html'"><i class="fas fa-user" style="color: white;"></i></button>
+                    <button class="butt" onclick="location.href='cartreport.html'"><img src="icon/icons8_shopping_cart_480px.png" alt="" class="shopping-basket"></button>
+                    
+                </div>
+            </div>
+       </div>
+        
+           
+    </div>
+</header>
+    <div style="height: 10px;"></div>
+
+<div class="archive-wrapper">
+    <!-- هدر صفحه و بخش مرتب‌سازی -->
+    <header class="archive-header">
+        <h1>تلویزیون‌های هوشمند</h1>
+        <div class="sorting-options">
+            <label>مرتب‌سازی:</label>
+            <select>
+                <option>جدیدترین</option>
+                <option>ارزان‌ترین</option>
+                <option>گران‌ترین</option>
+                <option>پرفروش‌ترین</option>
+            </select>
+        </div>
+    </header>
+
+    <div class="archive-content">
+        <!-- بخش فیلترها (سمت راست) -->
+        <aside class="filter-sidebar">
+            <form action="">
+            <div class="filter-box">
+                <h3>برندها</h3>
+                <label><input type="checkbox"> سامسونگ</label>
+                <label><input type="checkbox"> ال‌جی</label>
+                <label><input type="checkbox"> سونی</label>
+                <label><input type="checkbox"> اسنوا</label>
+            </div>
+
+            <div class="filter-box">
+                <h3>اندازه صفحه</h3>
+                <label><input type="checkbox"> ۳۲ تا ۴۳ اینچ</label>
+                <label><input type="checkbox"> ۵۰ تا ۵۵ اینچ</label>
+                <label><input type="checkbox"> ۶۵ اینچ و بالاتر</label>
+            </div>
+
+            <div class="filter-box">
+                <h3>محدوده قیمت (تومان)</h3>
+                <input type="range" min="0" max="100" class="price-slider">
+                <div class="price-labels">
+                    <span>از ۱۰ میلیون</span>
+                    <span>تا ۱۰۰ میلیون</span>
+                </div>
+            </div>
+            
+            <button type="submit" class="apply-filter-btn">اعمال فیلتر</button>
+        </form>
+        </aside>
+
+        <main class="body-card" style="display: flex; flex-direction: column; gap: 15px;">
+            <div class="products-grid">
+            <!-- کارت محصول ۱ -->
+            <div class="product-card">
+                <div class="product-badge">فروش ویژه</div>
+                <img src="./src/images/tv43inch.webp" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون  سامسونگ ۵۵ اینچ </h2>
+                    <div class="product-price-row">
+                        <span class="old-price">۳۲,۰۰۰,۰۰۰</span>
+                        <span class="main-price">۲۹,۵۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+
+            <!-- کارت محصول ۲ -->
+            <div class="product-card">
+                <img src="./src/images/tv65inch.webp" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون ال‌جی ۶۵ اینچ OLED</h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۷۵,۰۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+
+            <!-- کارت محصول ۳ -->
+            <div class="product-card">
+                <img src="./src/images/tv75inch.webp" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون سونی ۵۰ اینچ سری X80</h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۴۱,۰۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- line two -->
+
+        <div class="products-grid">
+            <!-- کارت محصول ۱ -->
+            <div class="product-card">
+                <div class="product-badge">1 عدد باقی مانده</div>
+                <img src="./src/images/tv/Aplus.jpg" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون 50 اینچ  آپلاس</h2>
+                    <div class="product-price-row">
+                        <span class="old-price">۶۰,۱۴۴,۸۰۰</span>
+                        <span class="main-price">۵۸,۳۹۴,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+
+            <!-- کارت محصول ۲ -->
+            <div class="product-card">
+                <img src="./src/images/tv/Gplus.jpg" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون جی پلاس 50  اینچ OLED</h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۶۸,۰۰۰,۰۰۰  تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+
+            <!-- کارت محصول ۳ -->
+            <div class="product-card">
+                <img src="./src/images/tv/xvison.jpg" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون 100 اینچ ایکس ویژن</h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۴۰۰,۰۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+        </div>
+
+            <!-- line tree -->
+
+        <div class="products-grid">
+            <!-- کارت محصول ۱ -->
+            <div class="product-card">
+                <div class="product-badge">ارسال رایگان</div>
+                <img src="./src/images/tv/gplus2.jpg" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون  جی پلاس 50  اینچ </h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۶۶,۰۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+
+            <!-- کارت محصول ۲ -->
+            <div class="product-card">
+                <img src="./src/images/tv/Aplus2.jpg" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون آپلاس  75  اینچ QOLED</h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۱۴۹,۰۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+
+            <!-- کارت محصول ۳ -->
+            <div class="product-card">
+                <img src="./src/images/tv/xvison2.jpg" alt="تلویزیون" class="product-img">
+                <div class="product-info">
+                    <h2 class="product-name">تلویزیون 50  اینچ ایکس ویژن</h2>
+                    <div class="product-price-row">
+                        <span class="main-price">۶۳,۴۰۰,۰۰۰ تومان</span>
+                    </div>
+                    <button class="add-to-cart">افزودن به سبد</button>
+                </div>
+            </div>
+        </div>
+        </main>
+
+        
+    </div>
+
+    <footer id="footer">
+        <div class="page-number">
+            <button class="footer-btn">1</button>
+            <button class="footer-btn">2</button>
+            <button class="footer-btn">...</button>
+            <button class="footer-btn">99</button>
+        </div>
+        
+    </footer>
+</div>
+
+</body>
+</html>

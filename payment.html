@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صفحه تسویه حساب</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./font3/css/all.css">
+</head>
+<body>
+    <header class="site-navigation">
+    <div class="nav-wrapper">
+
+        
+       
+       <div class="co-shop-logo"> <div class="shop-logo">Audio<span class="red-text">Visual</span>Shop</div> </div>
+        
+       <div class="makes-header-row">
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+            <label for="menu-toggle" class="hamburger-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="main-nav-links">
+                <ul>
+                    <li><a href="home.html">صفحه اصلی</a></li>
+                    <li><a href="tvproduct.html">تلویزیون</a></li>
+                    <li><a href="audioproduct.html">سیستم صوتی</a></li>
+                    <li><a href="gajetproduct.html"> کالای دیجیتال</a></li>
+                    <li><a href="article.html">آخرین مقالات</a></li>
+                </ul>
+            </nav>
+        
+            <div class="respensive-header">
+                <div class="search-container">
+                    <form action="" class="search-btn" >
+                        <button type="submit"><i class="fa fa-search"></i></button>
+                        <input type="text" placeholder="جستجوی محصول...">
+                    
+                    </form>
+                </div>
+                <div class="log-item">
+                    <button class="butt" onclick="location.href='info.html'"><i class="fas fa-user" style="color: white;"></i></button>
+                    <button class="butt" onclick="location.href='cartreport.html'"><img src="icon/icons8_shopping_cart_480px.png" alt="" class="shopping-basket"></button>
+                    
+                </div>
+            </div>
+       </div>
+        
+           
+    </div>
+</header>
+    <div class="align-space"></div>
+
+<div class="checkout-wrapper">
+    <form class="checkout-form"></form>
+<div class="checkout-container">
+
+<!-- بخش فرم اطلاعات -->
+<section class="billing-section">
+<h2 class="section-title">اطلاعات ارسال و پرداخت</h2>
+
+<div class="input-row">
+<div class="input-group">
+<label for="fname">نام</label>
+<input type="text" id="fname" placeholder="مثلاً عرفان">
+</div>
+<div class="input-group">
+<label for="lname">نام خانوادگی</label>
+<input type="text" id="lname" placeholder="مثلاً محمدی">
+</div>
+</div>
+
+<div class="input-group">
+<label for="address">آدرس دقیق</label>
+<textarea id="address" rows="3" placeholder="خیابان، کوچه، پلاک..."></textarea>
+</div>
+
+<div class="input-row">
+<div class="input-group">
+<label for="city">شهر</label>
+<input type="text" id="city">
+</div>
+<div class="input-group">
+<label for="zip">کد پستی</label>
+<input type="text" id="zip">
+</div>
+</div>
+
+<h3 class="sub-title">روش پرداخت</h3>
+<div class="payment-options">
+<label class="radio-card">
+<input type="radio" name="payment" checked>
+<span>درگاه بانکی (شتاب)</span>
+</label>
+<label class="radio-card">
+<input type="radio" name="payment">
+<span>پرداخت در محل</span>
+</label>
+</div>
+
+</section>
+
+<!-- بخش خلاصه سفارش -->
+<aside class="summary-section">
+<h2 class="section-title">خلاصه سفارش</h2>
+<div class="cart-items">
+<div class="item-row">
+<span>محصول شماره یک</span>
+<span>۱۲۵,۰۰۰ تومان</span>
+</div>
+<div class="item-row">
+<span>هزینه ارسال</span>
+<span>۲۵,۰۰۰ تومان</span>
+</div>
+<hr>
+<div class="item-row total-price">
+<span>قابل پرداخت:</span>
+<span>۱۵۰,۰۰۰ تومان</span>
+</div>
+</div>
+<button type="submit" class="submit-btn">تکمیل خرید و پرداخت</button>
+</aside>
+
+</div>
+</form>
+</div>
+
+</body>
+</html>
